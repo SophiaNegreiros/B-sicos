@@ -1,0 +1,7 @@
+nome = input('digite o nome do funcionário: ')
+salario = float(input('informe o salário atual: '))
+aumento = float((salario)/0,15)
+salario_atual = (aumento+salario)
+print(salario)
+print(aumento)
+print(salario_atual)

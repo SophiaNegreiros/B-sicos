@@ -1,0 +1,8 @@
+nome = input("digite o seu nome: ")
+email = input("digite o seu email: ")
+idade = int(input("digite sua idade: "))
+altura = float(input("informe a sua altura: "))
+print(nome)
+print(email)
+print(idade)
+print(altura)
